@@ -1,0 +1,21 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="450"
+        x:Class="TennisScore.MainWindow"
+        Title="TennisScore">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="251*"/>
+            <RowDefinition Height="183*"/>
+        </Grid.RowDefinitions>
+        <Button Content="0:0" HorizontalAlignment="Left" Margin="148,0,0,0" VerticalAlignment="Center" Width="90" Height="38" FontSize="25" Grid.Row="1"/>
+        <Button Content="-" HorizontalAlignment="Left" Margin="44,24,0,0" VerticalAlignment="Top" Width="90" Height="38" BorderThickness="1,1,1,1" FontSize="35" Grid.Row="1"/>
+        <Button Content="-" HorizontalAlignment="Left" Margin="266,19,0,0" VerticalAlignment="Top" Width="90" Height="38" BorderThickness="1,1,1,1" FontSize="35" Grid.Row="1"/>
+        <Label Content="0" HorizontalAlignment="Left" Margin="44,94,0,42" Width="90" FontSize="50"/>
+        <Label Content=":" HorizontalAlignment="Left" Margin="167,94,0,42" Width="52" FontSize="40"/>
+        <Label Content="0" HorizontalAlignment="Left" Margin="266,88,0,48" Width="90" FontSize="50"/>
+
+    </Grid>
+</Window>
